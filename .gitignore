@@ -1,0 +1,19 @@
+# Obsidian 설정 (사용자별)
+.obsidian
+
+# 첨부 파일 (중복 방지)
+**/attachments/**
+
+
+# Opencode 패키지
+.opencode/package.json
+.opencode/package-lock.json
+.opencode/bun.lock
+.opencode/node_modules/
+
+# Presentation
+presentation/
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db

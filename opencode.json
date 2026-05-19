@@ -1,0 +1,34 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "vllm/qwen3.6-35b",
+  "default_agent": "techbiz",
+  "skills": {
+    "paths": [".opencode/skills"]
+  },
+  "agent": {
+    "techbiz": {
+      "mode": "primary",
+      "description": "테크노비즈(TECHBIZ) 기술전략본부의 Obsidian Vault 기반 업무 담당 에이전트. Tasks 관리, Memo 작성, SOP 조회, 보고서 작성, Logs 기록 등 전체 업무 워크플로우를 처리합니다.",
+      "permission": {
+        "edit": "allow",
+        "bash": {
+          "git *": "allow",
+          "rm *": "allow",
+          "*": "ask"
+        },
+        "read": "allow",
+        "glob": "allow",
+        "grep": "allow",
+        "list": "allow"
+      }
+    }
+  },
+  "permission": {
+    "edit": "allow",
+    "bash": {
+      "git *": "allow",
+      "rm *": "allow",
+      "*": "ask"
+    }
+  }
+}
